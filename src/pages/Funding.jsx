@@ -1,108 +1,98 @@
 import './Funding.css'
 
 export default function Funding() {
+  const uses = [
+    { icon: '📚', title: 'Financial Aid', desc: 'Supporting meritorious but financially constrained students in continuing their education.' },
+    { icon: '📖', title: 'Books & Infrastructure', desc: 'Providing books and essential infrastructure to students who need them most.' },
+    { icon: '🏆', title: 'Competition Prizes', desc: 'Prize money awarded to students who win BSG-organised academic competitions.' },
+    { icon: '🚌', title: 'Volunteer Logistics', desc: 'Covering travel and logistical costs for our dedicated volunteers.' },
+    { icon: '🏫', title: 'Service Expansion', desc: 'Establishing village libraries and placing permanent tutors in underserved communities.' },
+  ]
+
   return (
     <>
-      <section className="page-hero green">
-        <div className="container">
+      <section className="page-hero">
+        <div className="ph-glow" aria-hidden="true" />
+        <div className="container ph-inner">
+          <span className="section-label">Transparency</span>
           <h1>Funding Report</h1>
-          <p>Transparent, accountable, and community-driven.</p>
+          <p>Every rupee is tracked, published, and accountable to the community.</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
-
-          <div className="funding-intro">
-            <h2 className="section-title">Our Funding Principle</h2>
-            <p>
-              We have set an ambitious agenda for the future and believe that coordinated
-              efforts of all members will take us through to achievement of our objectives.
-              In order to execute projects locally and support them financially, efficient
-              fundraising remains a critical activity for the success of BSG.
-            </p>
-            <div className="principle-highlight">
-              <span className="ph-icon">💡</span>
+          <div className="principle-block">
+            <div className="pb-left">
+              <span className="section-label">Core Principle</span>
+              <h2>Save 1% of your income for the Nation.</h2>
               <p>
-                <strong>Save 1% of your income for the Nation.</strong><br />
-                This simple principle guides all our fundraising efforts.
+                We have set an ambitious agenda for the future. Coordinated contributions
+                from all members remain a critical activity for BSG's success. This simple
+                principle guides all our fundraising efforts.
+              </p>
+              <p>
+                Financial data showing our standing is presented every quarter. All event
+                expenditure is published after the day of the event.
               </p>
             </div>
-          </div>
-
-          <h2 className="section-title">How Funds Are Used</h2>
-          <ul className="fund-use-list">
-            <li>
-              <span className="fi">📚</span>
-              <div>
-                <strong>Financial Aid to Meritorious Students</strong>
-                <p>Supporting poor but deserving students in continuing their education.</p>
-              </div>
-            </li>
-            <li>
-              <span className="fi">📖</span>
-              <div>
-                <strong>Books & Infrastructure</strong>
-                <p>Providing books and other needed infrastructure for students.</p>
-              </div>
-            </li>
-            <li>
-              <span className="fi">🏆</span>
-              <div>
-                <strong>Prize Money</strong>
-                <p>Awarded to students who win Born to Serve competitions.</p>
-              </div>
-            </li>
-            <li>
-              <span className="fi">🚌</span>
-              <div>
-                <strong>Volunteer Logistics</strong>
-                <p>Travelling and other logistical costs for our volunteers.</p>
-              </div>
-            </li>
-            <li>
-              <span className="fi">🏫</span>
-              <div>
-                <strong>Service Expansion</strong>
-                <p>Setting up village libraries and providing permanent tutors for students.</p>
-              </div>
-            </li>
-          </ul>
-
-          <h2 className="section-title">Transparency Commitment</h2>
-          <p>
-            The amount of money spent for each event will be published after the day of
-            the event. Financial data showing where we stand will be presented every
-            quarter. All members of Born to Serve are encouraged to follow this principle
-            and contribute accordingly.
-          </p>
-
-          <div className="bank-card">
-            <h3>Bank Details for Contributions</h3>
-            <div className="bank-details">
-              <div className="bank-row">
-                <span className="bank-label">Account Name</span>
-                <span className="bank-value">BORN TO SERVE GROUP (BSG)</span>
-              </div>
-              <div className="bank-row">
-                <span className="bank-label">Account Number</span>
-                <span className="bank-value">059805005001</span>
-              </div>
-              <div className="bank-row">
-                <span className="bank-label">Branch</span>
-                <span className="bank-value">Hyderabad – Mindspace</span>
-              </div>
-              <div className="bank-row">
-                <span className="bank-label">IFSC Code</span>
-                <span className="bank-value">ICIC0000598</span>
-              </div>
-              <div className="bank-row">
-                <span className="bank-label">Bank</span>
-                <span className="bank-value">ICICI Bank</span>
+            <div className="pb-right">
+              <div className="pledge-card">
+                <div className="pledge-pct">1<span>%</span></div>
+                <p className="pledge-label">of your monthly income</p>
+                <p className="pledge-sub">No amount is too small when used for a noble cause.</p>
               </div>
             </div>
           </div>
+        </div>
+      </section>
 
+      <section className="section dark-section">
+        <div className="container">
+          <div className="label-row"><span className="section-label">Allocation</span></div>
+          <h2 className="section-heading">How Funds Are Used</h2>
+          <div className="uses-list">
+            {uses.map((u, i) => (
+              <div className="use-item" key={i}>
+                <div className="use-icon">{u.icon}</div>
+                <div>
+                  <h4>{u.title}</h4>
+                  <p>{u.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="label-row"><span className="section-label">Contribute</span></div>
+          <h2 className="section-heading">Bank Details</h2>
+          <p className="bank-intro">
+            Transfer your contribution directly to the BSG account. All transactions are
+            recorded and reported quarterly.
+          </p>
+          <div className="bank-card">
+            <div className="bank-card-header">
+              <span>ICICI Bank</span>
+              <span className="bank-badge">Verified Account</span>
+            </div>
+            <div className="bank-rows">
+              {[
+                ['Account Name', 'BORN TO SERVE GROUP (BSG)'],
+                ['Account Number', '059805005001'],
+                ['Branch', 'Hyderabad – Mindspace'],
+                ['IFSC Code', 'ICIC0000598'],
+                ['Bank', 'ICICI Bank'],
+              ].map(([label, value]) => (
+                <div className="bank-row" key={label}>
+                  <span className="bank-label">{label}</span>
+                  <span className="bank-value">{value}</span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
     </>

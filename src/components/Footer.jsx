@@ -6,8 +6,11 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <div className="footer-brand">
-          <strong>Born to Serve Group (BSG)</strong>
-          <p>Reg. No. 2050 &nbsp;·&nbsp; One passion, rise of great nation.</p>
+          <div className="footer-logo">BSG</div>
+          <div className="footer-brand-text">
+            <strong>Born to Serve Group</strong>
+            <span>One passion, rise of great nation.</span>
+          </div>
         </div>
         <div className="footer-links">
           <Link to="/">Home</Link>

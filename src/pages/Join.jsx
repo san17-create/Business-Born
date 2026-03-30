@@ -1,82 +1,88 @@
 import './Join.css'
 
+const fields = [
+  'Full Name',
+  'Company / College',
+  'Permanent Address',
+  'Mobile Number',
+  'Email Address',
+  'Why you would like to join BSG',
+  'How you heard about BSG',
+  'Areas you would like to volunteer',
+]
+
+const areas = ['Trainings', 'Mentoring', 'Fund Raising', 'Career Talks', 'Survey']
+
 export default function Join() {
   return (
     <>
-      <section className="page-hero green">
-        <div className="container">
+      <section className="page-hero">
+        <div className="ph-glow-left" aria-hidden="true" />
+        <div className="container ph-inner">
+          <span className="section-label">Membership</span>
           <h1>Join BSG</h1>
-          <p>Membership is open to anyone who shares our mission.</p>
+          <p>Open to anyone above 18 who shares our mission of empowering India through education.</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container join-layout">
-
-          <div className="join-info">
-            <h2 className="section-title">Membership Information</h2>
-            <p>
-              Any person above the age of 18 years is welcome to become a member of Born
-              to Serve Group. We welcome individuals who genuinely wish to contribute to
-              our objectives.
-            </p>
-
-            <h3 className="sub-title">Areas to Volunteer</h3>
-            <div className="volunteer-tags">
-              <span>Trainings</span>
-              <span>Mentoring</span>
-              <span>Fund Raising</span>
-              <span>Career Talks</span>
-              <span>Survey</span>
+          <div className="join-main">
+            <div className="label-row"><span className="section-label">Volunteer Areas</span></div>
+            <h2 className="section-heading">What you can do</h2>
+            <div className="area-tags">
+              {areas.map(a => <span key={a} className="area-tag">{a}</span>)}
             </div>
 
-            <h3 className="sub-title">How to Apply</h3>
-            <p>
+            <div className="join-divider" />
+
+            <div className="label-row"><span className="section-label">Application</span></div>
+            <h2 className="section-heading">How to Apply</h2>
+            <p className="apply-text">
               Send an email to{' '}
-              <a href="mailto:rajachowdari@gmail.com" className="email-link">
-                rajachowdari@gmail.com
-              </a>{' '}
-              with a CC to{' '}
-              <a href="mailto:borntoservebsbc@gmail.com" className="email-link">
-                borntoservebsbc@gmail.com
-              </a>
+              <a href="mailto:rajachowdari@gmail.com" className="link">rajachowdari@gmail.com</a>
+              {' '}with a CC to{' '}
+              <a href="mailto:borntoservebsbc@gmail.com" className="link">borntoservebsbc@gmail.com</a>
             </p>
 
-            <div className="required-info">
-              <h4>Include the following in your email:</h4>
-              <ol>
-                <li>Full Name</li>
-                <li>Company / College</li>
-                <li>Permanent Address</li>
-                <li>Mobile Number</li>
-                <li>Email Address</li>
-                <li>Why you would like to join BSG</li>
-                <li>How you heard about BSG</li>
-                <li>Areas you would like to volunteer</li>
+            <div className="fields-card">
+              <p className="fields-title">Include the following details in your email:</p>
+              <ol className="fields-list">
+                {fields.map((f, i) => (
+                  <li key={i}>
+                    <span className="field-num">{String(i + 1).padStart(2, '0')}</span>
+                    <span>{f}</span>
+                  </li>
+                ))}
               </ol>
             </div>
           </div>
 
           <div className="join-side">
-            <div className="join-card">
-              <h3>Ready to join?</h3>
-              <p>Click below to open your email client with the recipient already filled in.</p>
+            <div className="apply-card">
+              <div className="apply-card-top">
+                <span className="apply-icon">✉</span>
+                <h3>Ready to apply?</h3>
+              </div>
+              <p>Click the button below — your email client will open with the recipient pre-filled.</p>
               <a
                 href="mailto:rajachowdari@gmail.com?cc=borntoservebsbc@gmail.com&subject=BSG%20Membership%20Application"
-                className="btn-email"
+                className="btn-apply"
               >
-                ✉ Send Membership Email
+                Send Application Email
               </a>
             </div>
 
-            <div className="motto-card">
-              <p className="motto-text">
-                "Teaching people how to fish is better than giving them fish."
-              </p>
-              <p className="motto-credit">— The BSG Principle</p>
+            <div className="info-card">
+              <h4>Eligibility</h4>
+              <p>Any person who has attained the age of 18 years and wishes to meet the objectives of BSG is welcome to apply.</p>
+            </div>
+
+            <div className="quote-card">
+              <p>"Teaching people how to fish is better than giving them fish."</p>
+              <span>— The BSG Principle</span>
             </div>
           </div>
-
         </div>
       </section>
     </>

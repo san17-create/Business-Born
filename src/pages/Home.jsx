@@ -6,13 +6,40 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="hero">
-        <div className="container">
-          <p className="hero-reg">Reg. No. 2050</p>
-          <h1>Born to Serve Group</h1>
-          <p className="hero-tagline">One passion, rise of great nation.</p>
-          <div className="hero-cta">
-            <Link to="/join" className="btn-primary">Join BSG</Link>
-            <Link to="/funding" className="btn-outline">Support Us</Link>
+        <div className="hero-grid-bg" aria-hidden="true" />
+        <div className="hero-glow" aria-hidden="true" />
+        <div className="container hero-inner">
+          <div className="hero-badge">
+            <span className="badge-dot" />
+            Social Impact Organisation · Reg. No. 2050
+          </div>
+          <h1 className="hero-title">
+            Born to<br />
+            <span className="hero-accent">Serve.</span>
+          </h1>
+          <p className="hero-sub">
+            One passion, rise of great nation.<br />
+            A voluntary movement building India's future through education.
+          </p>
+          <div className="hero-actions">
+            <Link to="/join" className="btn-primary">Become a Member</Link>
+            <Link to="/funding" className="btn-ghost">Support the Cause →</Link>
+          </div>
+          <div className="hero-stats">
+            <div className="stat">
+              <span className="stat-n">7th–UG</span>
+              <span className="stat-l">Students Served</span>
+            </div>
+            <div className="stat-divider" />
+            <div className="stat">
+              <span className="stat-n">1%</span>
+              <span className="stat-l">Income Pledge</span>
+            </div>
+            <div className="stat-divider" />
+            <div className="stat">
+              <span className="stat-n">2018</span>
+              <span className="stat-l">Active Since</span>
+            </div>
           </div>
         </div>
       </section>
@@ -20,36 +47,37 @@ export default function Home() {
       {/* About */}
       <section className="section">
         <div className="container">
-          <h2 className="section-title">About Us</h2>
-          <p className="section-intro">
+          <div className="label-row">
+            <span className="section-label">About BSG</span>
+          </div>
+          <h2 className="section-heading">Who we are</h2>
+          <p className="section-lead">
             Born to Serve Group is a social service organisation of voluntary youngsters
-            who have taken it upon themselves to be genuinely helpful to society — especially
-            in bringing the power of education to those who need it most.
+            committed to driving meaningful change — particularly in bringing the
+            transformative power of education to underserved communities across rural India.
           </p>
         </div>
       </section>
 
       {/* Origin */}
-      <section className="section alt-bg">
+      <section className="section dark-section">
         <div className="container">
-          <h2 className="section-title">The Origin of Born To Serve</h2>
-          <div className="text-block">
+          <div className="label-row">
+            <span className="section-label">Our Story</span>
+          </div>
+          <h2 className="section-heading">The Origin</h2>
+          <div className="two-col">
             <p>
-              Most children in rural areas stop their education at some point due to many
-              reasons — some never went to school at all. The main problem is a lack of
-              awareness among children and their parents. The second is a lack of knowledge
-              about what to do after completing education.
+              Most children in rural areas stop their education at some point — some never
+              went to school at all. The root problem is a lack of awareness among children
+              and parents, and a lack of knowledge about what comes after completing
+              an education.
             </p>
             <p>
-              A group came together and decided to create awareness about education in
-              society — teaching how it would be helpful in different ways, highlighting
-              the importance of education, and explaining all the opportunities available
-              at every level.
-            </p>
-            <p>
-              The group initially started with a <strong>Village Knowledge Center</strong>,
-              giving tuition to poor students and providing useful reference books. This
-              group was eventually named <strong>"Born to Serve Group" (BSG)</strong>.
+              A group of passionate youngsters came together to change this — creating
+              awareness, teaching opportunities at every stage of education, and showing a
+              path forward. Starting as the <strong className="hl">Village Knowledge Center</strong>,
+              this group was eventually named <strong className="hl">Born to Serve Group (BSG)</strong>.
             </p>
           </div>
         </div>
@@ -58,32 +86,38 @@ export default function Home() {
       {/* Principles */}
       <section className="section">
         <div className="container">
-          <h2 className="section-title">Our Fundamental Principles</h2>
-          <div className="principles-grid">
-            <div className="principle-card">
-              <div className="principle-icon">🌱</div>
+          <div className="label-row">
+            <span className="section-label">Principles</span>
+          </div>
+          <h2 className="section-heading">What drives us</h2>
+          <div className="cards-grid">
+            <div className="card card-accent-teal">
+              <div className="card-icon teal-icon">🌱</div>
               <h3>Self Sustainism</h3>
               <p>
-                We give knowledge and skills to help individuals improve their own lives,
-                rather than satisfying their material needs. As the saying goes —
-                <em> "Teaching people how to fish is better than giving them fish."</em>
+                We equip individuals with knowledge and skills — not material handouts.
+                At BSG we make individuals stand on their own feet through mentorship,
+                career guidance, and village libraries.
               </p>
+              <blockquote className="card-quote">
+                "Teaching people how to fish is better than giving them fish."
+              </blockquote>
             </div>
-            <div className="principle-card">
-              <div className="principle-icon">🔗</div>
+            <div className="card card-accent-indigo">
+              <div className="card-icon indigo-icon">🔗</div>
               <h3>Hierarchical Service</h3>
               <p>
-                Service once received must be passed on. Those who benefit from BSG
-                are encouraged to contribute back to society and help others in turn.
+                Service received must be passed on. Those who benefit from BSG are
+                expected to give back — creating an ever-growing chain of upliftment
+                through the community.
               </p>
             </div>
-            <div className="principle-card">
-              <div className="principle-icon">🎯</div>
+            <div className="card card-accent-amber">
+              <div className="card-icon amber-icon">🎯</div>
               <h3>Vision</h3>
               <p>
-                A well-defined focus on the upliftment of society — from 7th grade to
-                undergraduate students — and showing employment opportunities to youngsters
-                who are seeking and motivated.
+                A laser-focused mission: educate from grade 7 through undergraduate level,
+                and open doors to employment for motivated youngsters across India.
               </p>
             </div>
           </div>
@@ -91,38 +125,56 @@ export default function Home() {
       </section>
 
       {/* Why Join */}
-      <section className="section alt-bg">
+      <section className="section dark-section">
         <div className="container">
-          <h2 className="section-title">Why Join BSG?</h2>
-          <ul className="why-list">
-            <li>
-              <span className="bullet">✦</span>
-              By serving through brotherhood, you gain the satisfaction that truly matters.
-            </li>
-            <li>
-              <span className="bullet">✦</span>
-              Your social networking, communication and other skill sets improve through active engagement.
-            </li>
-            <li>
-              <span className="bullet">✦</span>
-              By practising what you preach, you adopt good habits knowingly or unknowingly.
-            </li>
-          </ul>
-          <div className="why-cta">
-            <Link to="/join" className="btn-primary">Become a Member</Link>
+          <div className="label-row">
+            <span className="section-label">Motivation</span>
+          </div>
+          <h2 className="section-heading">Why join BSG?</h2>
+          <div className="why-list">
+            <div className="why-item">
+              <span className="why-num">01</span>
+              <div>
+                <h4>True Satisfaction</h4>
+                <p>By serving through brotherhood, you gain the fulfilment that no career or possession can replace.</p>
+              </div>
+            </div>
+            <div className="why-item">
+              <span className="why-num">02</span>
+              <div>
+                <h4>Skill Growth</h4>
+                <p>Active engagement in BSG sharpens your social networking, communication, and leadership abilities.</p>
+              </div>
+            </div>
+            <div className="why-item">
+              <span className="why-num">03</span>
+              <div>
+                <h4>Personal Excellence</h4>
+                <p>When you practice what you preach, you unknowingly adopt habits that make you a better person.</p>
+              </div>
+            </div>
+          </div>
+          <div style={{ marginTop: '2.5rem' }}>
+            <Link to="/join" className="btn-primary">Join the Movement</Link>
           </div>
         </div>
       </section>
 
-      {/* Career Guidance */}
+      {/* Career Guidance Banner */}
       <section className="section">
         <div className="container">
-          <h2 className="section-title">Gajwel Chapter — Career Guidance 2018–19</h2>
-          <p>
-            BSG conducted a Career Guidance programme for the Gajwel Division in 2018–19,
-            bringing educational and employment awareness to students in the region.
-            This reflects our commitment to hands-on, community-driven service.
-          </p>
+          <div className="banner">
+            <div className="banner-content">
+              <span className="section-label">Impact</span>
+              <h3>Gajwel Chapter — Career Guidance 2018–19</h3>
+              <p>
+                BSG conducted a comprehensive Career Guidance programme for the Gajwel
+                Division, creating educational awareness and employment pathways for
+                hundreds of students in the region.
+              </p>
+            </div>
+            <div className="banner-icon" aria-hidden="true">📍</div>
+          </div>
         </div>
       </section>
     </>
